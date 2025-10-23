@@ -1,1 +1,3 @@
 # Retail Fixtures and Display
+
+This project implements a blockchain-based merchandising platform for managing retail fixture lifecycles. Built with Clarity, the smart contract handles fixture design tracking, production coordination, installation management, and ongoing maintenance records. Store designers can create fixture entries with client details and production specs, update status throughout the workflow (design → production → installation → completed), and maintain comprehensive service histories. The platform uses Clarity maps for efficient data storage and principal-based access control to ensure only authorized designers can modify fixture records.
